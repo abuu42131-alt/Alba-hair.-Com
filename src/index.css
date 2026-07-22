@@ -1,0 +1,93 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    background-color: #FAF7F2;
+    color: #2D1C13;
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, h4, .font-serif-luxury {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+  }
+}
+
+/* Custom Utilities for Luxury Cosmetic Look */
+.bg-cream-light {
+  background-color: #FAF7F2;
+}
+
+.bg-cream-card {
+  background-color: #F5EFE6;
+}
+
+.bg-rose-powder {
+  background-color: #F9ECEC;
+}
+
+.text-gold-champagne {
+  color: #C5A059;
+}
+
+.bg-gold-champagne {
+  background-color: #C5A059;
+}
+
+.border-gold-champagne {
+  border-color: #C5A059;
+}
+
+/* Glassmorphism effects */
+.glass-panel {
+  background: rgba(250, 247, 242, 0.85);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
+
+.glass-panel-dark {
+  background: rgba(45, 28, 19, 0.90);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
+
+/* Luxury button glow & shine */
+.btn-gold {
+  background: linear-gradient(135deg, #D4AF37 0%, #C5A059 50%, #B8860B 100%);
+  color: #FFFFFF;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  box-shadow: 0 4px 15px rgba(197, 160, 89, 0.25);
+}
+
+.btn-gold:hover {
+  box-shadow: 0 6px 20px rgba(197, 160, 89, 0.4);
+  transform: translateY(-2px);
+}
+
+.btn-rose {
+  background-color: #F9ECEC;
+  color: #2D1C13;
+  border: 1px solid #E8C4C4;
+  transition: all 0.3s ease;
+}
+
+.btn-rose:hover {
+  background-color: #F3DBDB;
+  border-color: #D99B9B;
+}
+
+/* Smooth custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #FAF7F2;
+}
+::-webkit-scrollbar-thumb {
+  background: #E5D9C8;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #C5A059;
+}
+

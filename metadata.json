@@ -1,0 +1,6 @@
+{
+  "name": "ALBA HAIR - Soins Capillaires de Luxe",
+  "description": "Boutique en ligne élégante et haut de gamme de produits capillaires pour nourrir, réparer et sublimer la beauté naturelle de vos cheveux.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
